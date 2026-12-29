@@ -1,6 +1,6 @@
 const H=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],em=matchMedia('(prefers-reduced-motion:reduce)').matches;
 // ngôn ngữ
-const nn=v=>{H.lang=v;try{localStorage.setItem('dd-nn',v)}catch{}$$('[data-nn]').forEach(s=>s.value=v);document.title=$('title').dataset[v];$$('option[data-vi]').forEach(o=>o.textContent=o.dataset[v])};
+const nn=v=>{H.lang=v;try{localStorage.setItem('dd-nn',v)}catch{}$$('[data-nn]').forEach(s=>s.value=v);$$('.ma').forEach(b=>b.textContent=v.toUpperCase());document.title=$('title').dataset[v];$$('option[data-vi]').forEach(o=>o.textContent=o.dataset[v])};
 nn(H.lang);$$('[data-nn]').forEach(s=>s.onchange=e=>nn(e.target.value));
 // thực đơn trên điện thoại
 const mn=$('#mn'),me=$('#menu'),mo=o=>{me.classList.toggle('on',o);document.body.classList.toggle('khoa',o);mn.setAttribute('aria-expanded',o)};
